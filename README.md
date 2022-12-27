@@ -16,3 +16,21 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bahadirgezer/bahadirgezer/main/profile-summary-card-output/github/0-profile-details.svg">
   <img src="https://raw.githubusercontent.com/bahadirgezer/bahadirgezer/main/profile-summary-card-output/github/0-profile-details.svg">
 </picture>
+
+<table><tr>
+<td> 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bahadirgezer/bahadirgezer/main/profile-summary-card-output/github_dark/1-repos-per-language.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bahadirgezer/bahadirgezer/main/profile-summary-card-output/github/1-repos-per-language.svg">
+  <img src="https://raw.githubusercontent.com/bahadirgezer/bahadirgezer/main/profile-summary-card-output/github/1-repos-per-language.svg">
+</picture>
+</td>
+<td> 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bahadirgezer/bahadirgezer/main/profile-summary-card-output/github_dark/2-most-commit-language.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bahadirgezer/bahadirgezer/main/profile-summary-card-output/github_dark/2-most-commit-language.svg">
+  <img src="https://raw.githubusercontent.com/bahadirgezer/bahadirgezer/main/profile-summary-card-output/github_dark/2-most-commit-language.svg">
+</picture>
+</td>
+</tr></table>
+
