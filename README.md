@@ -3,9 +3,16 @@
 ![GitHub-Mark-Light](./b.png#gh-light-mode-only)
 ![GitHub-Mark-Dark ](./w.png#gh-dark-mode-only)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bahadirgezer/bahadirgezer/main/profile-summary-card-output/github_dark/0-profile-details.svg">
+  <img alt="default light mode image." src="https://raw.githubusercontent.com/bahadirgezer/bahadirgezer/main/profile-summary-card-output/github/0-profile-details.svg">
+</picture>
+
+
+
 <p align="center">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="(https://raw.githubusercontent.com/bahadirgezer/bahadirgezer/main/profile-summary-card-output/github_dark/0-profile-details.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bahadirgezer/bahadirgezer/main/profile-summary-card-output/github_dark/0-profile-details.svg">
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bahadirgezer/bahadirgezer/main/profile-summary-card-output/github/0-profile-details.svg">
     </picture>
 </p>
