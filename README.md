@@ -1,3 +1,7 @@
-### Hello!
+Bahadir Gezer, software engineer.  
+[bgezer.com](https://bgezer.com)
 
-My site is [bgezer.com](https://bgezer.com). I'm building [Ubi](https://ubi.versamigo.com).
+- TomTom: lane-level map data for driver assistance
+- Java, Scala, Python, Spark, Kafka, Databricks
+- Computer Engineering, Boğaziçi University, 2024
+- Leuven, Belgium
